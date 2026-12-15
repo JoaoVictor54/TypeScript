@@ -29,6 +29,10 @@ async function pesquisar():Promise<void>{
 
 console.log("asdasdasd");
 console.log("dsdsdsa");
+console.log("asdasdasd");
+console.log("dsdsdsa");
+console.log("asdasdasd");
+console.log("dsdsdsa");
 }
 
 pesquisar();
